@@ -1,0 +1,55 @@
+.us-map-container {
+	position: relative;
+	display: inline-block;
+}
+
+.us-map-container svg {
+	max-width: 100%;
+	height: auto;
+}
+
+.us-state {
+	cursor: pointer;
+	transition: fill 0.2s ease, stroke 0.2s ease, opacity 0.2s ease;
+}
+
+.us-state.state-inactive {
+	fill: #e6e6e6;
+	stroke: #a1a1a1;
+	opacity: 0.8;
+	cursor: not-allowed;
+}
+
+.us-state.state-default {
+	fill: #d0e6ff;
+	stroke: #3a72a4;
+}
+
+.us-state.state-default:hover {
+	fill: #b8dbff;
+}
+
+.us-state.state-active {
+	fill: #ffcc80;
+	stroke: #c47a00;
+}
+
+.us-map-tooltip {
+	position: absolute;
+	pointer-events: none;
+	z-index: 10;
+	background: rgba(0, 0, 0, 0.8);
+	color: #fff;
+	font-size: 12px;
+	padding: 6px 8px;
+	border-radius: 4px;
+	transform: translate(-50%, -120%);
+	white-space: nowrap;
+	opacity: 0;
+	transition: opacity 0.12s ease;
+}
+
+.us-map-tooltip[data-visible="true"] {
+	opacity: 1;
+}
+
