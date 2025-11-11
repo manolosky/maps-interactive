@@ -4,7 +4,7 @@ import { EVENT_NAME, getStateClass, isTwoLetterCode, toDataMap } from './utils'
 // Import SVG as raw text from project root (tsup loader maps .svg to text)
 // This keeps the source-of-truth in the root file provided by the user.
 // @ts-expect-error - esbuild text loader returns string
-import rootUSMapSvg from '../..//us_map.svg'
+import rootUSMapSvg from '../assets/us_map.svg'
 import './styles.css'
 
 const TOOLTIP_ID = 'us-map-tooltip'

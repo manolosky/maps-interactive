@@ -3,7 +3,7 @@ import { render, fireEvent } from '@testing-library/react'
 import { USMap } from '../src/USMap'
 import { EVENT_NAME } from '../src/utils'
 
-vi.mock('../..//us_map.svg', () => {
+vi.mock('../assets/us_map.svg', () => {
 	const svg = `
 <svg viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg">
   <path id="CA" data-name="California" d="M10 10 L20 10 L20 20 L10 20 Z" style="fill:#f9f9f9;stroke:#000"/>
